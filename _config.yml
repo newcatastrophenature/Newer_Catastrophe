@@ -1,0 +1,11 @@
+title: Jerry Cornelius Fansite
+description: A tribute to Michael Moorcock's anarchic hero
+theme: minima
+
+nav:
+  - title: "Home"
+    url: /
+  - title: "Stories"
+    url: /stories/
+  - title: "Novels"
+    url: /novels/
